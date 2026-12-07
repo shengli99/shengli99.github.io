@@ -1,0 +1,15 @@
+---
+title: CV
+permalink: /cv/
+nav_order: 5
+pdf: /assets/pdf/CV_of_ShengLi.pdf
+updated: December 2026
+---
+
+<div class="cv-tools">
+  <p>Last updated: {{ page.updated }}</p>
+  <a class="button" href="{{ page.pdf | relative_url }}" download>Download PDF</a>
+</div>
+<object class="cv-preview" data="{{ page.pdf | relative_url }}" type="application/pdf" aria-label="Sheng Li’s curriculum vitae">
+  <p><a href="{{ page.pdf | relative_url }}">Open the CV as a PDF</a></p>
+</object>

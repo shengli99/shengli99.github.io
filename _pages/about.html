@@ -1,0 +1,59 @@
+---
+title: About
+permalink: /
+nav_order: 1
+---
+
+<section class="intro" aria-labelledby="profile-name">
+  <div>
+    <h1 id="profile-name">Sheng Li</h1>
+    <p class="affiliation">Ph.D. Student at the University of Pittsburgh</p>
+    <p>Hi! I am Sheng Li. I am currently a final-year Ph.D. student in the
+      <a href="https://www.cs.pitt.edu/">Department of Computer Science</a> at the
+      <a href="https://www.pitt.edu/">University of Pittsburgh</a>, advised by
+      <a href="https://xzt102.github.io/">Dr. Xulong Tang</a>. I received my B.E. degree
+      in Software Engineering from <a href="https://www.scu.edu.cn/">Sichuan University</a>, China, in 2020.</p>
+    <p>My research focuses on designing and optimizing Efficient and Effective Machine Learning Algorithms and Systems, spanning applications in Image/Video Generation, Large Language Models, Self-supervised Contrastive Learning, Supervised Model Training, and 3D Gaussian Splatting. My research targets platforms ranging from large-scale cloud clusters to resource-constrained edge devices.</p>
+    <div class="profile-links">
+      <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+      <a href="{{ site.google_scholar }}">Google Scholar</a>
+      <a href="{{ site.linkedin }}">LinkedIn</a>
+    </div>
+  </div>
+  <img class="portrait" src="{{ '/assets/img/avatar.JPEG' | relative_url }}" width="888" height="888" alt="Sheng Li">
+</section>
+
+<section>
+  <div class="section-heading">
+    <h2>Selected Publications</h2>
+    <a href="{{ '/publications/' | relative_url }}">All publications</a>
+  </div>
+  {% bibliography --group_by none --query @*[selected=true]* %}
+</section>
+
+<section>
+  <h2>Experience</h2>
+  <ul class="experience">
+    {% for job in site.data.experience %}
+      <li>
+        <img src="{{ job.logo | prepend: '/assets/img/logos/' | relative_url }}" alt="" width="48" height="48">
+        <div>
+          <h3>{{ job.organization }}</h3>
+          <p>{{ job.title }} · {{ job.period }}</p>
+          <p>{{ job.mentors }}</p>
+          <p>{{ job.topic }}</p>
+        </div>
+      </li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section>
+  <h2>News</h2>
+  <ul class="news">
+    {% assign visible_news = site.data.news | where_exp: 'item', 'item.hidden != true' %}
+    {% for item in visible_news limit:10 %}
+      <li><time datetime="{{ item.date }}">{{ item.date | date: '%b %Y' }}</time><span>{{ item.text | escape }}</span></li>
+    {% endfor %}
+  </ul>
+</section>

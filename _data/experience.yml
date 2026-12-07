@@ -1,18 +1,13 @@
 - organization: Apple
   logo: Apple_logo_black.png
-  period: May 2026 - August 2026
+  period: May 2026 – August 2026
   title: Research Intern
-  mentors:
-    - name: Zhanghao Sun
-      prefix: Dr.
-    - name: Tianyi Zhang
-      prefix: Dr.
+  mentors: "Mentors: Dr. Zhanghao Sun and Dr. Tianyi Zhang"
   topic: Efficient Image/Video Generation
 
 - organization: Adobe Research
   logo: adobe.png
   period: May 2025 – November 2025
-  title: Research Scientist\Engineer Intern
-  mentors:
-    - name: Yifan Gong
-    - name: Yan Kang
+  title: Research Scientist/Engineer Intern
+  mentors: 'Mentor: <a href="https://yifanfanfanfan.github.io/">Dr. Yifan Gong</a>'
+  topic: Efficient Video Generation

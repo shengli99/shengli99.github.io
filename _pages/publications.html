@@ -1,0 +1,16 @@
+---
+title: Publications
+permalink: /publications/
+nav_order: 2
+---
+
+<p class="note">* indicates equal contribution.</p>
+<div id="paper-filter" hidden>
+  <label for="paper-query">Filter publications</label>
+  <input type="search" id="paper-query" placeholder="Title, author, venue, or year">
+  <p id="filter-status" role="status"></p>
+</div>
+<div id="publications">
+  {% bibliography %}
+</div>
+<script defer src="{{ '/assets/js/publications.js' | relative_url }}"></script>
