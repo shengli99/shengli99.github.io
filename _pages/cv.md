@@ -9,7 +9,7 @@ nav_order: 5
 
 <p class="post-description"><strong>Last updated:</strong> February 2026</p>
 
-<object data="/assets/pdf/CV_of_Sheng_Li.pdf" type="application/pdf" width="100%" height="1000px">
+<object data="/assets/pdf/CV_of_ShengLi.pdf" type="application/pdf" width="100%" height="1000px">
   <p>Unable to display CV PDF file. <a href="/assets/pdf/CV_of_Sheng_Li.pdf">Download PDF</a> instead.</p>
 </object>
 
