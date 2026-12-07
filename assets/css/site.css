@@ -50,10 +50,22 @@ h3 { font-size: 1.12rem; line-height: 1.35; }
 .affiliation { color: var(--muted); font-size: 1.12rem; margin-bottom: 1.25rem; }
 .portrait { display: block; width: 100%; height: auto; border-radius: .4rem; }
 .profile-links { margin-top: 1.4rem; }
+#copy-email {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--link);
+  font: inherit;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+  cursor: pointer;
+}
+#contact-status { color: var(--muted); font-size: .9rem; }
+#contact-address { margin-top: .5rem; width: min(100%, 24ch); font: inherit; }
 main > section + section { margin-top: 3rem; }
 .section-heading { align-items: baseline; }
 .section-heading h2 { margin: 0; }
-.section-heading a, .profile-links a { font-size: .94rem; }
+.section-heading a, .profile-links { font-size: .94rem; }
 ol.bibliography, .experience, .news { padding: 0; list-style: none; }
 ol.bibliography { margin: 1.25rem 0; }
 .paper { padding: 1.15rem 0; border-top: 1px solid var(--rule); }

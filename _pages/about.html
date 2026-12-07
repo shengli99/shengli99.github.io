@@ -15,10 +15,14 @@ nav_order: 1
       in Software Engineering from <a href="https://www.scu.edu.cn/">Sichuan University</a>, China, in 2020.</p>
     <p>My research focuses on designing and optimizing Efficient and Effective Machine Learning Algorithms and Systems, spanning applications in Image/Video Generation, Large Language Models, Self-supervised Contrastive Learning, Supervised Model Training, and 3D Gaussian Splatting. My research targets platforms ranging from large-scale cloud clusters to resource-constrained edge devices.</p>
     <div class="profile-links">
-      <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+      <button id="copy-email" type="button" title="Copy email address" hidden>Contact</button>
+      <noscript><a href="mailto:{{ site.email | escape }}">Contact</a></noscript>
       <a href="{{ site.google_scholar }}">Google Scholar</a>
       <a href="{{ site.linkedin }}">LinkedIn</a>
+      <span id="contact-status" role="status"></span>
     </div>
+    <input id="contact-address" type="text" aria-label="Email address to copy" value="{{ site.email | escape }}" readonly hidden>
+    <script defer src="{{ '/assets/js/contact.js' | relative_url }}"></script>
   </div>
   <img class="portrait" src="{{ '/assets/img/avatar.JPEG' | relative_url }}" width="888" height="888" alt="Sheng Li">
 </section>
