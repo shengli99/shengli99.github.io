@@ -16,15 +16,12 @@
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="masthead">
-    <div class="wrap masthead-inner">
-      <a href="{{ '/' | relative_url }}" class="wordmark">{{ site.title }}</a>
-      <nav aria-label="Main navigation">
-        {% assign tabs = site.pages | where_exp: 'item', 'item.nav_order' | sort: 'nav_order' %}
-        {% for tab in tabs %}
-          <a href="{{ tab.url | relative_url }}"{% if page.url == tab.url %} aria-current="page"{% endif %}>{{ tab.title }}</a>
-        {% endfor %}
-      </nav>
-    </div>
+    <nav class="wrap" aria-label="Main navigation">
+      {% assign tabs = site.pages | where_exp: 'item', 'item.nav_order' | sort: 'nav_order' %}
+      {% for tab in tabs %}
+        <a href="{{ tab.url | relative_url }}"{% if page.url == tab.url %} aria-current="page"{% endif %}>{{ tab.title }}</a>
+      {% endfor %}
+    </nav>
   </header>
   <main id="main" class="wrap">
     {% unless page.url == '/' %}<h1>{{ page.title }}</h1>{% endunless %}
