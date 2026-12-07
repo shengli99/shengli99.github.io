@@ -62,14 +62,7 @@ ol.bibliography { margin: 1.25rem 0; }
 .paper-meta, .venue, .note, .cv-tools p, .news time, footer { color: var(--muted); }
 .paper-meta, .paper-links, summary { font-size: .91rem; }
 .paper-meta span { font-weight: 650; }
-.paper-year, h2.bibliography {
-  color: var(--link);
-  background: var(--tint);
-  font-weight: 700;
-  padding: .08em .35em;
-  border-radius: .2em;
-}
-h2.bibliography { width: fit-content; }
+.paper-year, h2.bibliography { font-weight: 700; }
 .paper h3 { font: 600 1.25rem/1.4 var(--serif); margin: .25rem 0; }
 .paper p, .experience p { margin: .12rem 0; }
 .paper-links { display: inline-flex; margin-right: .8rem; }
