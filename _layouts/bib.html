@@ -1,7 +1,7 @@
 ---
 ---
 <article class="paper" id="{{ entry.key }}">
-  <div class="paper-meta"><span>{{ entry.abbr }}</span> · {{ entry.year }}{% if entry.highlight %} · {{ entry.highlight }}{% endif %}</div>
+  <div class="paper-meta"><span>{{ entry.abbr }}</span> · {{ entry.year }}{% if entry.highlight %} · <strong>{{ entry.highlight | escape }}</strong>{% endif %}</div>
   <h3>{{ entry.title | escape_once }}</h3>
   <p class="authors">
     {%- for author in entry.author_array -%}

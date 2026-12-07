@@ -74,6 +74,7 @@ sup { line-height: 0; }
 .experience img { object-fit: contain; padding: .35rem; background: white; border-radius: .3rem; }
 .experience h3 { margin-bottom: .1rem; }
 .news li { grid-template-columns: 6rem 1fr; }
+.news p { margin: 0; }
 #paper-filter { margin: 1.5rem 0; }
 #paper-filter label { display: block; font-weight: 600; }
 input[type="search"] { font: inherit; color: var(--ink); background: var(--paper); border: 1px solid var(--muted); border-radius: .25rem; padding: .4rem .7rem; width: min(26rem, 100%); }
